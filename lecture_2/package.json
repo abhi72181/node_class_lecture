@@ -1,0 +1,12 @@
+{
+  "name": "lecture_2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "my":"node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}

@@ -1,0 +1,14 @@
+{
+  "name": "monday21072025",
+  "version": "1.0.0",
+  "description": "abcd",
+  "main": "index.js",
+  "scripts": {
+    "my_script": "node index.js"
+  },
+  "author": "abhishek",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
