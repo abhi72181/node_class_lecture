@@ -20,6 +20,13 @@
             "director": "rohit shetty",
             "year": 2008,
             "genre": "comedy"
+        },
+        {
+            "id": 4,
+            "title": "son of sardaar 2",
+            "director": "sardaar singh",
+            "year": 2025,
+            "genre": "Comedy"
         }
     ],
     "lectures": [
